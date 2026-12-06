@@ -1,0 +1,18 @@
+{
+  "name": "octojoker",
+  "version": "1.0.3",
+  "private": true,
+  "type": "module",
+  "description": "章鱼牌 OCTOJOKER — 深海像素风扑克肉鸽网页游戏",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5"
+  }
+}
